@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#48251f">
+<meta name="description" content="إن هذا القرآن يهدي للتي هي أقوم - رحلة تدبر وبيان في تفسير أضواء البيان للشنقيطي.">
+<title>إن هذا القرآن يهدي للتي هي أقوم | الموقع الرسمي</title>
+<style>
+:root{
+ --wine:#48251f;--wine2:#63372e;--gold:#bd9654;
+ --copper:#a66b48;--cream:#fff8e9;--sand:#eadcc5;
+ --ink:#382820;--muted:#78695c;--green:#247b50
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);
+ font-family:"Noto Naskh Arabic","Amiri","Traditional Arabic",serif;
+ line-height:1.9}
+a{color:inherit}
+.container{width:min(1100px,92%);margin:auto}
+header{
+ position:relative;overflow:hidden;text-align:center;color:var(--cream);
+ background:radial-gradient(ellipse at top,#75483a 0,#48251f 65%,#321914 100%);
+ padding:25px 15px 70px;border-bottom:4px solid var(--gold)
+}
+.topline{display:flex;justify-content:center;align-items:center;gap:12px;
+ color:#e7c995;font-size:13px;letter-spacing:1px}
+.logo-mark{width:48px;height:48px;border:1px solid var(--gold);
+ border-radius:50%;display:grid;place-items:center;color:#e4c18a;font-size:24px}
+.lanterns{display:flex;justify-content:space-between;max-width:700px;
+ margin:8px auto 0;color:#d4ad6c;font-size:28px}
+.lanterns span{animation:swing 4s ease-in-out infinite;transform-origin:top}
+.lanterns span:last-child{animation-delay:1.2s}
+@keyframes swing{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+h1{font-size:clamp(27px,5vw,48px);line-height:1.5;
+ margin:25px auto 8px;color:#f9e8c6}
+.subtitle{color:#e1c9a1;font-size:18px;margin:0}
+.verse{max-width:850px;margin:30px auto 0;padding:22px;
+ border:1px solid rgba(210,174,112,.65);border-radius:20px;
+ background:rgba(255,255,255,.045);color:#fff4dc;
+ font-size:clamp(19px,3vw,27px);line-height:2.1}
+.verse small{display:block;color:#d4ad6c;font-size:14px;margin-top:8px}
+.ornament{color:var(--gold);font-size:22px;letter-spacing:8px}
+nav{position:sticky;top:0;z-index:50;background:#fffaf0;
+ border-bottom:1px solid var(--sand);box-shadow:0 3px 15px #3828200c}
+.navinner{display:flex;align-items:center;justify-content:center;
+ gap:25px;flex-wrap:wrap;padding:10px}
+nav a{text-decoration:none;color:var(--wine);font-weight:bold;font-size:14px}
+nav a:hover{color:var(--copper)}
+section{padding:55px 0}
+.section-title{text-align:center;color:var(--wine);font-size:30px;margin:0 0 8px}
+.section-desc{text-align:center;color:var(--muted);margin:0 auto 30px;max-width:720px}
+.intro{max-width:850px;margin:auto;text-align:center}
+.intro-card{background:#fffdf7;border:1px solid var(--sand);
+ border-radius:22px;padding:27px;box-shadow:0 10px 30px #3828200b}
+.intro-card h3{color:var(--wine);font-size:22px;margin:0 0 10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.card{background:#fffdf8;border:1px solid var(--sand);border-radius:18px;
+ padding:22px;text-align:center;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:var(--gold)}
+.card .symbol{font-size:27px;color:var(--copper)}
+.card h3{font-size:19px;color:var(--wine);margin:7px 0}
+.card p{font-size:14px;color:var(--muted);margin:0}
+.latest{background:#f1e5d2;border-block:1px solid #dfcba9}
+.latest-box{max-width:850px;margin:auto;text-align:center;padding:30px;
+ border:1px solid #d3b987;border-radius:22px;background:#fffaf0}
+.latest-box h3{font-size:24px;color:var(--wine);margin:0 0 10px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+ padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:bold;
+ transition:.2s;border:1px solid transparent}
+.btn:hover{transform:translateY(-2px)}
+.primary{background:var(--wine);color:#fff8e9}
+.secondary{border-color:var(--gold);color:var(--wine);background:#fffaf0}
+.green{background:var(--green);color:white}
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.topic{background:#fffdf8;border:1px solid var(--sand);
+ border-radius:13px;padding:12px 17px;color:var(--wine)}
+.topic a{text-decoration:none}
+.topic a:hover{text-decoration:underline}
+.loading{text-align:center;color:var(--muted)}
+footer{background:#38201b;color:#f4e5c9;text-align:center;padding:35px 15px}
+footer p{margin:5px}
+footer a{color:#e6c68f}
+.whatsapp-fixed{position:fixed;z-index:99;bottom:18px;left:16px;
+ background:#247b50;color:white;text-decoration:none;border-radius:30px;
+ padding:10px 17px;box-shadow:0 5px 20px #0003;font-weight:bold}
+@media(max-width:700px){
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .topics{grid-template-columns:1fr}
+ nav .navinner{gap:13px}
+}
+@media(max-width:420px){
+ .grid{grid-template-columns:1fr}
+ .verse{padding:15px}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="topline"><span class="logo-mark">❋</span><span>الموقع الرسمي للتطبيق</span></div>
+ <div class="lanterns"><span>♧</span><span>❋</span></div>
+ <div class="ornament">❋ ❧ ❋</div>
+ <h1>إن هذا القرآن يهدي للتي هي أقوم</h1>
+ <p class="subtitle">رحلة تدبر وبيان في تفسير أضواء البيان</p>
+ <div class="verse">
+ ﴿إِنَّ هَٰذَا الْقُرْآنَ يَهْدِي لِلَّتِي هِيَ أَقْوَمُ وَيُبَشِّرُ الْمُؤْمِنِينَ الَّذِينَ يَعْمَلُونَ الصَّالِحَاتِ أَنَّ لَهُمْ أَجْرًا كَبِيرًا﴾
+ <small>سورة الإسراء · الآية 9</small>
+ </div>
+</header>
+<nav><div class="navinner">
+ <a href="#about">عن المشروع</a><a href="#features">المميزات</a>
+ <a href="#latest">أحدث إضافة</a><a href="#topics">الموضوعات</a>
+ <a href="#download">تنزيل التطبيق</a>
+</div></nav>
+
+<section id="about">
+ <div class="container intro">
+  <div class="ornament">❋ ❧ ❋</div>
+  <h2 class="section-title">نور من هداية القرآن</h2>
+  <p class="section-desc">محتوى علمي من تفسير أضواء البيان في إيضاح القرآن بالقرآن.</p>
+  <div class="intro-card">
+   <h3>أضواء البيان في إيضاح القرآن بالقرآن</h3>
+   <p>يعرض المشروع موضوعات مختارة من تفسير الشيخ العلامة محمد الأمين بن محمد المختار بن عبد القادر الجكني الشنقيطي رحمه الله تعالى، في تجربة عربية منظمة تساعد القارئ على الوصول إلى الموضوعات وقراءة مادتها.</p>
+   <p>حرصنا على المحافظة على النصوص العلمية ومصدرها، وتقديمها في واجهة واضحة ومريحة للقراءة.</p>
+  </div>
+ </div>
+</section>
+
+<section id="features">
+ <div class="container">
+  <h2 class="section-title">مميزات التطبيق</h2>
+  <p class="section-desc">تجربة قراءة عربية تجمع سهولة التصفح ووضوح المحتوى.</p>
+  <div class="grid">
+   <article class="card"><div class="symbol">❋</div><h3>واجهة إسلامية أنيقة</h3><p>ألوان خمريّة وعاجية ولمسات ذهبية وزخارف عربية هادئة.</p></article>
+   <article class="card"><div class="symbol">⌕</div><h3>فهرس الموضوعات</h3><p>الوصول المنظم إلى موضوعات التفسير وفصوله.</p></article>
+   <article class="card"><div class="symbol">Aa</div><h3>قراءة مريحة</h3><p>تنسيق عربي واضح ومساحة مناسبة لقراءة النصوص.</p></article>
+   <article class="card"><div class="symbol">＋</div><h3>التحكم بالخط</h3><p>أدوات لتكبير وتصغير النص حسب الحاجة.</p></article>
+   <article class="card"><div class="symbol">▤</div><h3>النسخ والمشاركة</h3><p>أدوات مساعدة للتعامل مع النصوص ومشاركتها.</p></article>
+   <article class="card"><div class="symbol">◉</div><h3>يعمل دون اتصال</h3><p>محتوى التطبيق العلمي مدمج داخله لقراءته دون إنترنت.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="latest" id="latest">
+ <div class="container">
+  <div class="latest-box">
+   <div class="ornament">❋ ❧ ❋</div>
+   <h3>أحدث إضافة في التطبيق</h3>
+   <p>تطوير الواجهة الرئيسية بهوية زخرفية عربية، وإضافة الآية الكريمة كاملة، والتعريف بكتاب أضواء البيان ومؤلفه، مع فوانيس وزخارف نباتية وتفاصيل ذهبية هادئة.</p>
+   <p>كما أضيف زر مباشر للتواصل مع المطور عبر واتساب.</p>
+   <div class="actions"><a class="btn primary" href="reader.html">تصفح الموضوعات</a></div>
+  </div>
+ </div>
+</section>
+
+<section id="topics">
+ <div class="container">
+  <h2 class="section-title">موضوعات التفسير</h2>
+  <p class="section-desc">تصفح الموضوعات المتاحة في النسخة الحالية من المشروع.</p>
+  <div id="topic-list" class="topics"><p class="loading">جارٍ تحميل فهرس الموضوعات…</p></div>
+  <div class="actions"><a class="btn secondary" href="reader.html">فتح مكتبة القراءة</a></div>
+ </div>
+</section>
+
+<section id="download">
+ <div class="container">
+  <h2 class="section-title">ابدأ رحلتك مع التطبيق</h2>
+  <p class="section-desc">احصل على نسخة Android من صفحة البناء الرسمية، وتحقق من أحدث ملف APK متاح.</p>
+  <div class="actions">
+   <a class="btn primary" href="https://github.com/GhayyathAI/QuranGuides/actions" target="_blank" rel="noopener">⬇ تنزيل التطبيق الآن</a>
+   <a class="btn green" href="https://wa.me/967778480055" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+  </div>
+  <p class="section-desc" style="margin-top:18px;font-size:13px">قد يتطلب تنزيل ملف البناء فتح أحدث عملية ناجحة واختيار قسم Artifacts.</p>
+ </div>
+</section>
+
+<footer>
+ <div class="ornament">❋ ❧ ❋</div>
+ <p><strong>إن هذا القرآن يهدي للتي هي أقوم</strong></p>
+ <p>إعداد وبرمجة وتطوير: محمد عبد الرحمن غياث</p>
+ <p><a href="https://wa.me/967778480055">التواصل مع المطور عبر واتساب</a></p>
+ <p style="font-size:12px;color:#d6c3a5">المحتوى العلمي من تفسير أضواء البيان · جميع الحقوق محفوظة</p>
+</footer>
+<a class="whatsapp-fixed" href="https://wa.me/967778480055" target="_blank" rel="noopener">✆ واتساب</a>
+
+<script>
+fetch("data.json").then(r=>{if(!r.ok)throw Error();return r.json()})
+.then(data=>{
+ const pages=data.pages||[];
+ const box=document.getElementById("topic-list");
+ box.innerHTML="";
+ pages.forEach((p,i)=>{
+  const item=document.createElement("div");
+  item.className="topic";
+  const a=document.createElement("a");
+  a.href="reader.html";
+  a.textContent=(i+1)+". "+(p.title||"موضوع "+(i+1));
+  item.appendChild(a);box.appendChild(item);
+ });
+ if(!pages.length)box.textContent="يمكنك تصفح الموضوعات من صفحة القراءة.";
+})
+.catch(()=>{document.getElementById("topic-list").textContent="يمكنك فتح صفحة القراءة للاطلاع على الفهرس.";});
+</script>
+</body>
+</html>
